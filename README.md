@@ -1,268 +1,419 @@
-<!--
-  THE TOM CODES | GitHub Profile README
-  Repository name must be exactly: TheTomCodes
-  Design note: GitHub README pages do not execute custom CSS or JavaScript.
-  Animated effects below use hosted SVG images and badges supported by GitHub.
---><div align="center"><a href="https://github.com/TheTomCodes">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:070B1A,18:101B3D,42:312E81,70:6D28D9,100:06B6D4&text=MAHAMMADALI%20AGLODIYA&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%20%E2%80%A2%20%20AI%2FML%20ENTHUSIAST&descSize=17&descAlignY=58&animation=fadeIn" alt="Mahammadali Aglodiya — Full-Stack Developer and AI/ML Enthusiast" />
-</a><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2400&pause=650&color=22D3EE&center=true&vCenter=true&width=850&height=55&lines=Building+full-stack+web+applications;Connecting+AI%2FML+with+real-world+workflows;Python+%7C+React+%7C+FastAPI+%7C+PHP;From+an+idea+to+a+working+product" alt="Animated developer tagline" /><p>
-  <a href="mailto:mohammadaliaglodiya51@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-Email-111827?style=for-the-badge&logo=gmail&logoColor=white&labelColor=7C3AED" alt="Email Mahammadali" /></a>
-  <a href="https://github.com/TheTomCodes"><img src="https://img.shields.io/badge/GITHUB-TheTomCodes-111827?style=for-the-badge&logo=github&logoColor=white&labelColor=0891B2" alt="GitHub profile" /></a>
-  <img src="https://komarev.com/ghpvc/?username=TheTomCodes&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
-</p><p>
-  <img src="https://img.shields.io/github/followers/TheTomCodes?style=flat-square&logo=github&label=Followers&color=0891B2" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/TheTomCodes?style=flat-square&logo=github&label=Stars&color=7C3AED" alt="GitHub stars" />
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%2B%20FULL--STACK-0F172A?style=flat-square&labelColor=111827" alt="Development focus" />
-</p></div><div align="center">
-  <h2>⚡ &nbsp; I BUILD SOFTWARE THAT SOLVES REAL PROBLEMS &nbsp; ⚡</h2>
-  <p><b>Full-Stack Development</b> &nbsp; • &nbsp; <b>AI / ML Integration</b> &nbsp; • &nbsp; <b>Backend Engineering</b></p>
-</div><table>
-  <tr>
-    <td width="58%" valign="top">
-      <h2>👋 Hey, I'm Mahammadali</h2>
-      <p>I'm a full-stack developer and AI/ML enthusiast who enjoys turning ideas into practical, user-friendly applications. I work across frontend interfaces, backend APIs, relational databases, and AI-powered workflows.</p>
-      <p>My hands-on experience includes a <b>3-month Python Developer internship at BISAG-N, Gandhinagar</b>, where I worked on satellite-image object detection and backend API development.</p>
-      <p>I've also built projects involving <b>YOLOv8 computer vision</b>, <b>OCR-based document processing</b>, and <b>LLM-powered document understanding</b> using the Google Gemini API.</p>
-      <p>
-        <img src="https://img.shields.io/badge/BUILDING-Full--Stack%20Apps-172554?style=flat-square&labelColor=1E1B4B" alt="Building full-stack apps" />
-        <img src="https://img.shields.io/badge/EXPLORING-AI%20%2F%20ML-164E63?style=flat-square&labelColor=083344" alt="Exploring AI and ML" />
-        <img src="https://img.shields.io/badge/BASED_ON-Problem%20Solving-4C1D95?style=flat-square&labelColor=2E1065" alt="Problem solving" />
-      </p>
-    </td>
-    <td width="42%" valign="top">
-      <h3 align="center">🖥️ &nbsp; DEVELOPER CONSOLE</h3>
-      <pre>
-┌─────────────────────────────────┐
-│  THE TOM CODES                  │
-├─────────────────────────────────┤
-│  ROLE      Full-Stack Developer │
-│  INTEREST  AI / ML Engineering  │
-│  LANGUAGES Python · PHP · JS    │
-│  FRONTEND  React · Tailwind     │
-│  BACKEND   FastAPI · Flask      │
-│  DATA      MySQL · PostgreSQL   │
-│  EXPERIENCE BISAG-N · 3 months  │
-└─────────────────────────────────┘
-      </pre>
-      <p align="center"><i>Learn continuously. Build carefully. Ship useful work.</i></p>
-    </td>
-  </tr>
-</table><div align="center">
-  <h2>🧬 &nbsp; TECH STACK</h2>
-  <p><i>Tools and technologies used across my projects and development work</i></p>
-  <img src="https://skillicons.dev/icons?i=python,php,js,html,css,react,tailwind,bootstrap,mysql,postgres,git,github,vscode,visualstudio&theme=dark&perline=7" alt="Python, PHP, JavaScript, HTML, CSS, React, Tailwind, Bootstrap, MySQL, PostgreSQL, Git, GitHub, VS Code and Visual Studio icons" />
-</div><table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ LANGUAGES & FRONTEND</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ BACKEND & DATABASE</h3>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-        <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ AI / ML & DOCUMENT INTELLIGENCE</h3>
-      <p>
-        <img src="https://img.shields.io/badge/YOLOv8-111827?style=for-the-badge" alt="YOLOv8" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-        <img src="https://img.shields.io/badge/Tesseract_OCR-0F766E?style=for-the-badge" alt="Tesseract OCR" />
-        <img src="https://img.shields.io/badge/Google_Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ TOOLS & ENGINEERING</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-        <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-        <img src="https://img.shields.io/badge/Leaflet.js-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet.js" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge" alt="JWT" />
-      </p>
-    </td>
-  </tr>
-</table><div align="center">
-  <h2>🚀 &nbsp; FEATURED PROJECTS</h2>
-  <p><i>Selected work across AI, computer vision, document automation and full-stack systems</i></p>
-</div><table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 01 — NeuroScan AI</h3>
-      <p><b>Brain Tumour Detection Platform</b></p>
-      <p>A full-stack medical-imaging project for brain tumour detection and classification, with scan analysis, patient records and analytics.</p>
-      <ul>
-        <li>React dashboard for scan analysis, patient records and analytics.</li>
-        <li>Flask + YOLOv8 inference service with detection/classification model routing.</li>
-        <li>OpenCV fallback for lesion segmentation.</li>
-        <li>FastAPI, JWT authentication, bcrypt hashing and role-based access.</li>
-        <li>SQLAlchemy + PostgreSQL records, ICD-10 codes, risk scoring and PDF report export.</li>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahammadali Aglodiya | Full-Stack Developer and AI/ML Enthusiast</title>
+<meta name="description" content="Portfolio of Mahammadali Aglodiya: full-stack web applications, REST APIs and AI/ML systems.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#080C16;--panel:#0E1424;--text:#E8EAF2;--muted:#8B93A7;--signal:#5EEAD4;--ember:#FDBA74;--line:rgba(232,234,242,.1);--sans:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:var(--sans);background:var(--ink);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:60}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:4px}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;width:100%}
+#prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:2px;background:var(--signal);transform:scaleX(0);transform-origin:0 50%;z-index:70}
+
+/* Navigation */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(8,12,22,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:800;font-size:1.05rem;letter-spacing:-.01em}
+.links{display:flex;gap:28px}
+.links a{color:var(--muted);font-size:.95rem;transition:color .25s}
+.links a:hover{color:var(--text)}
+.burger{display:none;position:relative;width:44px;height:44px;background:none;border:0;cursor:pointer;color:var(--text)}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;transition:transform .3s,opacity .3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:26px}
+.open .burger span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.open .burger span:nth-child(2){opacity:0}
+.open .burger span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* Hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:96px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+h1{font-size:clamp(3rem,9vw,7.2rem);line-height:.92;font-weight:800;letter-spacing:-.045em}
+.hi{animation:rise .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+.role{margin:26px 0 18px;font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:500;color:var(--signal);min-height:1.5em}
+.role::after{content:"";display:inline-block;width:3px;height:1em;margin-left:6px;vertical-align:-2px;background:var(--signal);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.intro{max-width:52ch;color:var(--muted);font-size:1.08rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;border:1px solid var(--line);transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--signal);color:var(--ink);border-color:var(--signal)}
+.btn-p:hover{background:transparent;color:var(--signal)}
+.btn-o:hover{border-color:var(--signal);color:var(--signal)}
+.u{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s ease,color .3s}
+.u:hover{background-size:100% 1px;color:var(--signal)}
+.socials{display:flex;margin-top:40px}
+.socials a{display:inline-flex;align-items:center;gap:10px;color:var(--muted);font-size:.95rem;padding-bottom:3px}
+.socials a:hover{color:var(--text)}
+
+/* Developer console */
+.console{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.console-bar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);font:500 .75rem var(--mono);color:var(--muted)}
+.live{display:inline-flex;align-items:center;gap:8px;color:var(--signal)}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--signal);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(94,234,212,.55)}70%,100%{box-shadow:0 0 0 9px rgba(94,234,212,0)}}
+pre{font:400 .84rem/1.85 var(--mono);color:#C5CBDA;padding:20px;overflow-x:auto;white-space:pre}
+.p{color:var(--ember)}
+.v{color:var(--signal)}
+
+/* Ticker */
+.ticker{overflow:hidden;border-block:1px solid var(--line);padding:22px 0}
+.track{display:flex;width:max-content;animation:tick 34s linear infinite}
+.track span{padding-right:56px;font-size:clamp(1.3rem,3vw,2rem);font-weight:700;color:var(--muted);white-space:nowrap;letter-spacing:-.02em}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{padding:120px 0;scroll-margin-top:64px}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(2.1rem,5vw,3.6rem);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-bottom:48px;max-width:18ch}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:start}
+.lede{font-size:clamp(1.25rem,2.3vw,1.6rem);line-height:1.4;letter-spacing:-.01em}
+.about .body{margin-top:24px;color:var(--muted);max-width:60ch}
+.about .body b{color:var(--text);font-weight:600}
+dl div{padding:18px 0;border-top:1px solid var(--line)}
+dt{font-size:.88rem;color:var(--muted)}
+dd{font-size:1.05rem;font-weight:500;margin-top:2px}
+
+/* Rows */
+.row{display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:12px 40px;padding:30px 0;border-top:1px solid var(--line)}
+.row h3{font-size:1.2rem;font-weight:600;line-height:1.3}
+.muted{color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:1.1rem;font-weight:500}
+.tags span{transition:color .25s}
+.tags span:hover{color:var(--signal)}
+.bul{display:grid;gap:10px;margin:18px 0;color:var(--muted)}
+.bul li{position:relative;padding-left:22px}
+.bul li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:2px;background:var(--signal)}
+.stack{font-size:.92rem;color:var(--ember)}
+
+/* Projects */
+.list{border-bottom:1px solid var(--line)}
+.proj{border-top:1px solid var(--line)}
+.proj summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 24px;padding:28px 0;transition:padding .35s ease}
+.proj summary::-webkit-details-marker{display:none}
+.proj summary:hover{padding-left:12px}
+.pn{grid-column:1;grid-row:1;font-size:clamp(1.4rem,3vw,2.2rem);font-weight:700;letter-spacing:-.02em;transition:color .25s}
+.pd{grid-column:1;grid-row:2;color:var(--muted);font-size:.98rem}
+.pmark{grid-column:2;grid-row:1/3;font-size:1.8rem;line-height:1;color:var(--muted);transition:transform .35s ease,color .25s}
+.proj summary:hover .pn,.proj[open] .pn{color:var(--signal)}
+.proj[open] .pmark{transform:rotate(45deg);color:var(--signal)}
+.pbody{padding:0 0 32px;max-width:72ch;color:var(--muted)}
+.proj[open] .pbody{animation:open .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes open{from{opacity:0;transform:translateY(-8px)}}
+.pbody p+p{margin-top:8px}
+
+/* Contact */
+.mail{font-size:clamp(1.3rem,4.6vw,3.4rem);font-weight:700;letter-spacing:-.03em;line-height:1.2}
+.contact .intro{margin-bottom:36px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* Responsive */
+@media (max-width:900px){
+  .burger{display:block}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px 24px 20px;background:var(--ink);border-bottom:1px solid var(--line);opacity:0;pointer-events:none;transform:translateY(-6px);transition:opacity .3s,transform .3s}
+  .links a{display:block;padding:14px 0;border-top:1px solid var(--line);color:var(--text);font-size:1.05rem}
+  .open .links{opacity:1;pointer-events:auto;transform:none}
+  .hero .wrap,.about{grid-template-columns:1fr;gap:48px}
+  .row{grid-template-columns:1fr;gap:10px}
+}
+@media (max-width:560px){
+  section{padding:88px 0}
+  .wrap{padding:0 20px}
+  .hero{padding:110px 0 56px}
+  h2{margin-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+</svg>
+
+<div id="prog"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Mahammadali</a>
+    <nav>
+      <ul class="links" id="links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-      <p><b>STACK</b><br />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square" alt="YOLOv8" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 02 — Scanline</h3>
-      <p><b>AI Document Processing Platform</b></p>
-      <p>An end-to-end workflow that processes scanned IDs, invoices, certificates and reports using OCR and an LLM-based extraction flow.</p>
-      <ul>
-        <li>OCR + Google Gemini API for document classification and key-field extraction.</li>
-        <li>Low-confidence extractions flagged for human review.</li>
-        <li>Full-text search and CSV export.</li>
-        <li>Audit log and admin dashboard.</li>
-        <li>FastAPI and PostgreSQL backend with a React interface.</li>
-      </ul>
-      <p><b>STACK</b><br />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Tesseract_OCR-0F766E?style=flat-square" alt="Tesseract OCR" />
-        <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛰️ 03 — Satellite Image Detection</h3>
-      <p><b>AI + GIS Detection Platform</b></p>
-      <p>A full-stack GIS platform for processing high-resolution satellite imagery with custom-trained YOLOv8 models.</p>
-      <ul>
-        <li>React interface with an automated dashboard, statistics and report rendering.</li>
-        <li>FastAPI and Flask detection pipelines.</li>
-        <li>Leaflet.js map layers and client-side drawing tools.</li>
-        <li>Coordinate capture to trigger real-time detection workflows.</li>
-      </ul>
-      <p><b>STACK</b><br />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square" alt="YOLOv8" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-        <img src="https://img.shields.io/badge/Leaflet.js-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet.js" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✨ MY ENGINEERING APPROACH</h3>
-      <p>I enjoy working across the complete application flow:</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/01-Frontend-312E81?style=for-the-badge" alt="Frontend" /><br />
-        <img src="https://img.shields.io/badge/02-Backend_APIs-4338CA?style=for-the-badge" alt="Backend APIs" /><br />
-        <img src="https://img.shields.io/badge/03-Database-0E7490?style=for-the-badge" alt="Database" /><br />
-        <img src="https://img.shields.io/badge/04-AI_%2F_ML-0F766E?style=for-the-badge" alt="AI and ML" /><br />
-        <img src="https://img.shields.io/badge/05-Useful_Product-7C3AED?style=for-the-badge" alt="Useful product" />
-      </p>
-      <p align="center"><i>Build each layer to work together as one product.</i></p>
-    </td>
-  </tr>
-</table><div align="center">
-  <h2>🧩 &nbsp; MORE PROJECTS</h2>
-</div><table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏢 Society Management System</h3>
-      <p>Multi-role web application for residential operations, maintenance tracking, building communication, resident profiles and ledger entries.</p>
-      <p><b>PHP · MySQL · JavaScript · Bootstrap</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 Grocery Store Management System</h3>
-      <p>Inventory and point-of-sale workflows with stock-variance detection, real-time invoicing and transaction history.</p>
-      <p><b>PHP · SQL · JavaScript · Bootstrap</b></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Classroom Management System</h3>
-      <p>Educational platform with attendance and student records, assignment tracking and role-based instructor/student access.</p>
-      <p><b>PHP · MySQL · JavaScript · Tailwind CSS</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>👨‍💼 Employee Management System</h3>
-      <p>HR utility for employee records, organizational structure, position logs and administrative tracking.</p>
-      <p><b>PHP · MySQL · JavaScript · Tailwind CSS</b></p>
-    </td>
-  </tr>
-</table><div align="center">
-  <h2>💼 &nbsp; EXPERIENCE</h2>
-</div><table>
-  <tr>
-    <td width="18%" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/3-MONTHS-7C3AED?style=for-the-badge" alt="Three months" />
-    </td>
-    <td width="82%" valign="top">
-      <h3>Python Developer Intern — BISAG-N</h3>
-      <p><b>Gandhinagar, Gujarat</b></p>
-      <ul>
-        <li>Developed a Satellite Image Detection System using YOLOv8 for object detection on geospatial imagery.</li>
-        <li>Built RESTful APIs with FastAPI and Flask.</li>
-        <li>Worked with PostgreSQL and SQLAlchemy ORM for relational data management.</li>
-        <li>Implemented JWT-based authentication.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-        <img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square" alt="YOLOv8" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      </p>
-    </td>
-  </tr>
-</table><div align="center">
-  <h2>🎓 &nbsp; EDUCATION</h2>
-</div><table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Master of Computer Applications (MCA)</h3>
-      <p><b>L. J. Institute of Computer Applications</b><br />Ahmedabad</p>
-      <img src="https://img.shields.io/badge/2024--2026-MCA-312E81?style=for-the-badge" alt="MCA 2024 to 2026" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 Bachelor of Computer Applications (BCA)</h3>
-      <p><b>I.T. Sheliya Jafari B.C.A. College</b><br />Siddhpur</p>
-      <img src="https://img.shields.io/badge/2021--2024-BCA-0E7490?style=for-the-badge" alt="BCA 2021 to 2024" />
-    </td>
-  </tr>
-</table><div align="center">
-  <h2>📊 &nbsp; GITHUB CONTROL ROOM</h2>
-  <p><i>Live GitHub statistics — loaded from public profile activity</i></p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=TheTomCodes&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=A78BFA&text_color=E5E7EB&ring_color=7C3AED" alt="Mahammadali's GitHub statistics" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=TheTomCodes&hide_border=true&background=0B1020&ring=22D3EE&fire=F472B6&currStreakLabel=E5E7EB&sideLabels=C4B5FD&dates=94A3B8" alt="GitHub contribution streak" />
-  <br />
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheTomCodes&layout=compact&langs_count=8&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E5E7EB" alt="Most used programming languages" />
-  <br />
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheTomCodes&bg_color=0B1020&color=22D3EE&line=8B5CF6&point=F472B6&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-  <br />
-  <img src="https://github-profile-trophy.vercel.app/?username=TheTomCodes&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies" />
-</div><div align="center">
-  <h2>🤝 &nbsp; LET'S CONNECT</h2>
-  <p>I'm interested in opportunities involving <b>Full-Stack Development</b>, <b>Python Backend Development</b> and <b>practical AI/ML applications</b>.</p>
-  <p>
-    <a href="mailto:mohammadaliaglodiya51@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-    <a href="https://github.com/TheTomCodes"><img src="https://img.shields.io/badge/GITHUB-THE%20TOM%20CODES-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub" /></a>
-  </p>
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2200&pause=750&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=CODE.+CREATE.+LEARN.+REPEAT.;THANKS+FOR+VISITING+MY+PROFILE!" alt="Code create learn repeat animated footer" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=155&section=footer&color=0:06B6D4,35:312E81,70:111827,100:070B1A" alt="Profile footer wave" />
+    </nav>
+    <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 class="hi" style="--d:.05s">Mahammadali<br>Aglodiya</h1>
+      <p class="role hi" style="--d:.25s">I build <span id="typed"></span></p>
+      <p class="intro hi" style="--d:.4s">Full-stack developer and AI/ML enthusiast turning ideas into practical, user-friendly applications across React interfaces, FastAPI and PHP backends, relational databases and AI-powered workflows.</p>
+      <div class="actions hi" style="--d:.55s">
+        <a class="btn btn-p" href="#work">See selected work</a>
+        <a class="btn btn-o" href="mailto:mohammadaliaglodiya51@gmail.com"><svg class="ic" viewBox="0 0 24 24"><use href="#i-mail"/></svg>Email me</a>
+      </div>
+      <div class="socials hi" style="--d:.7s">
+        <a class="u" href="https://github.com/TheTomCodes" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-code"/></svg>github.com/TheTomCodes</a>
+      </div>
+    </div>
+    <div class="console hi" style="--d:.35s">
+      <div class="console-bar"><span>portfolio.sh</span><span class="live">online</span></div>
+      <pre><span class="p">$</span> whoami
+<span class="v">Mahammadali Aglodiya</span>
+
+<span class="p">$</span> cat focus.txt
+Full-stack web applications
+AI/ML and computer vision
+Document intelligence with Gemini
+
+<span class="p">$</span> status
+<span class="v">open to opportunities</span></pre>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Python</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>YOLOv8</span><span>OpenCV</span><span>Gemini API</span><span>Tesseract OCR</span><span>Flask</span><span>Leaflet.js</span>
+    <span>Python</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>YOLOv8</span><span>OpenCV</span><span>Gemini API</span><span>Tesseract OCR</span><span>Flask</span><span>Leaflet.js</span>
+  </div>
 </div>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>Building software that solves real problems.</h2>
+      <p class="lede">I enjoy turning ideas into applications people actually use, with clean interfaces, solid APIs and data that holds together.</p>
+      <div class="body">
+        <p>My hands-on experience includes a <b>3-month Python Developer internship at BISAG-N, Gandhinagar</b>, where I worked on satellite-image object detection and backend API development.</p>
+        <p style="margin-top:16px">I have also built projects involving <b>YOLOv8 computer vision</b>, <b>OCR-based document processing</b> and <b>LLM-powered document understanding</b> with the Google Gemini API.</p>
+      </div>
+    </div>
+    <dl>
+      <div><dt>Internship</dt><dd>Python Developer at BISAG-N, 3 months</dd></div>
+      <div><dt>Focus</dt><dd>Full-stack apps and AI/ML integration</dd></div>
+      <div><dt>Strengths</dt><dd>Backend APIs, databases, computer vision, document AI</dd></div>
+      <div><dt>Education</dt><dd>MCA, 2024 to 2026</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Tools I reach for</h2>
+    <div class="row"><h3>Languages and frontend</h3><div class="tags"><span>Python</span><span>PHP</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>React</span><span>Tailwind CSS</span><span>Bootstrap</span><span>Leaflet.js</span></div></div>
+    <div class="row"><h3>Backend and data</h3><div class="tags"><span>FastAPI</span><span>Flask</span><span>SQLAlchemy</span><span>JWT</span><span>MySQL</span><span>PostgreSQL</span><span>WordPress</span></div></div>
+    <div class="row"><h3>AI and document intelligence</h3><div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Tesseract OCR</span><span>Google Gemini API</span></div></div>
+    <div class="row"><h3>Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Jupyter</span><span>XAMPP</span></div></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <div class="list">
+      <details class="proj" open>
+        <summary><span class="pn">NeuroScan AI</span><span class="pd">Brain tumour detection and classification platform</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <ul class="bul">
+            <li>React dashboard for scan analysis, patient records and analytics.</li>
+            <li>Flask and YOLOv8 inference service with detection and classification model routing.</li>
+            <li>OpenCV fallback for lesion segmentation.</li>
+            <li>FastAPI with JWT authentication, bcrypt hashing and role-based access.</li>
+            <li>SQLAlchemy and PostgreSQL records with ICD-10 codes, risk scoring and PDF report export.</li>
+          </ul>
+          <p class="stack">Python, React, FastAPI, Flask, YOLOv8, PostgreSQL</p>
+        </div>
+      </details>
+      <details class="proj">
+        <summary><span class="pn">Scanline</span><span class="pd">AI document processing with OCR and Gemini</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <ul class="bul">
+            <li>OCR and Google Gemini API for document classification and key-field extraction.</li>
+            <li>Low-confidence extractions flagged for human review.</li>
+            <li>Full-text search, CSV export and an audit log.</li>
+            <li>Admin dashboard on a FastAPI and PostgreSQL backend with a React interface.</li>
+          </ul>
+          <p class="stack">FastAPI, PostgreSQL, React, Tesseract OCR, Gemini API</p>
+        </div>
+      </details>
+      <details class="proj">
+        <summary><span class="pn">Satellite Image Detection</span><span class="pd">GIS platform running custom YOLOv8 models on satellite imagery</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <ul class="bul">
+            <li>React interface with an automated dashboard, statistics and report rendering.</li>
+            <li>FastAPI and Flask detection pipelines.</li>
+            <li>Leaflet.js map layers and client-side drawing tools.</li>
+            <li>Coordinate capture that triggers real-time detection workflows.</li>
+          </ul>
+          <p class="stack">Python, React, YOLOv8, OpenCV, Leaflet.js</p>
+        </div>
+      </details>
+      <details class="proj">
+        <summary><span class="pn">Society Management System</span><span class="pd">Multi-role residential operations and ledger tracking</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <p>Maintenance tracking, building communication, resident profiles and ledger entries.</p>
+          <p class="stack">PHP, MySQL, JavaScript, Bootstrap</p>
+        </div>
+      </details>
+      <details class="proj">
+        <summary><span class="pn">Grocery Store Management System</span><span class="pd">Inventory, point of sale and invoicing</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <p>Stock-variance detection, real-time invoicing and transaction history.</p>
+          <p class="stack">PHP, SQL, JavaScript, Bootstrap</p>
+        </div>
+      </details>
+      <details class="proj">
+        <summary><span class="pn">Classroom Management System</span><span class="pd">Attendance, student records and assignments</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <p>Assignment tracking and role-based instructor and student access.</p>
+          <p class="stack">PHP, MySQL, JavaScript, Tailwind CSS</p>
+        </div>
+      </details>
+      <details class="proj">
+        <summary><span class="pn">Employee Management System</span><span class="pd">HR records, organisation structure and position logs</span><span class="pmark" aria-hidden="true">+</span></summary>
+        <div class="pbody">
+          <p>Employee records, organisational structure, position logs and administrative tracking.</p>
+          <p class="stack">PHP, MySQL, JavaScript, Tailwind CSS</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="row">
+      <div class="muted">Internship<br>3 months<br>BISAG-N, Gandhinagar, Gujarat</div>
+      <div>
+        <h3>Python Developer Intern</h3>
+        <ul class="bul">
+          <li>Developed a satellite image detection system using YOLOv8 for object detection on geospatial imagery.</li>
+          <li>Built RESTful APIs with FastAPI and Flask.</li>
+          <li>Worked with PostgreSQL and the SQLAlchemy ORM for relational data management.</li>
+          <li>Implemented JWT-based authentication.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="row">
+      <div class="muted">2024 to 2026</div>
+      <div><h3>Master of Computer Applications (MCA)</h3><p class="muted" style="margin-top:6px">L. J. Institute of Computer Applications, Ahmedabad</p></div>
+    </div>
+    <div class="row">
+      <div class="muted">2021 to 2024</div>
+      <div><h3>Bachelor of Computer Applications (BCA)</h3><p class="muted" style="margin-top:6px">I.T. Sheliya Jafari B.C.A. College, Siddhpur</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="github">
+  <div class="wrap">
+    <h2>Code on GitHub</h2>
+    <div class="row">
+      <h3>TheTomCodes</h3>
+      <div>
+        <p class="muted">Repositories and projects across full-stack development, AI/ML and document automation.</p>
+        <a class="u" href="https://github.com/TheTomCodes" target="_blank" rel="noopener" style="display:inline-block;margin-top:16px;font-weight:600">Open GitHub profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's build something useful.</h2>
+    <p class="intro">I'm interested in full-stack development, Python backend work and practical AI/ML applications.</p>
+    <a class="mail u" href="mailto:mohammadaliaglodiya51@gmail.com">mohammadaliaglodiya51@gmail.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr"></span> Mahammadali Aglodiya</span>
+    <span>Built with HTML, CSS and JavaScript</span>
+  </div>
+</footer>
+
+<script>
+const nav = document.querySelector('.nav');
+const burger = document.querySelector('.burger');
+const prog = document.getElementById('prog');
+
+burger.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', String(open));
+});
+document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => {
+  nav.classList.remove('open');
+  burger.setAttribute('aria-expanded', 'false');
+}));
+
+const onScroll = () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  prog.style.transform = `scaleX(${max > 0 ? h.scrollTop / max : 0})`;
+  nav.classList.toggle('scrolled', window.scrollY > 10);
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+const words = [
+  'full-stack web applications.',
+  'AI/ML systems with real-world impact.',
+  'document intelligence with Gemini.',
+  'products from idea to launch.'
+];
+const typed = document.getElementById('typed');
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  typed.textContent = words[0];
+} else {
+  let w = 0, c = 0, del = false;
+  const tick = () => {
+    const t = words[w];
+    if (!del) {
+      c++;
+      typed.textContent = t.slice(0, c);
+      if (c === t.length) { del = true; setTimeout(tick, 1800); return; }
+    } else {
+      c--;
+      typed.textContent = t.slice(0, c);
+      if (c === 0) { del = false; w = (w + 1) % words.length; }
+    }
+    setTimeout(tick, del ? 38 : 72);
+  };
+  tick();
+}
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
