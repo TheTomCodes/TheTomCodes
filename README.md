@@ -5,12 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mahammadali Aglodiya | Full-Stack Developer and AI/ML Enthusiast</title>
 <meta name="description" content="Portfolio of Mahammadali Aglodiya: full-stack web applications, REST APIs and AI/ML systems.">
+<meta name="theme-color" content="#080C16">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Mahammadali Aglodiya | Full-Stack Developer">
+<meta property="og:description" content="Full-stack development, AI/ML, computer vision and document intelligence.">
+<meta property="og:type" content="website">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#080C16;--panel:#0E1424;--text:#E8EAF2;--muted:#8B93A7;--signal:#5EEAD4;--ember:#FDBA74;--line:rgba(232,234,242,.1);--sans:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--ink:#080C16;--panel:#0E1424;--text:#E8EAF2;--muted:#8B93A7;--signal:#5EEAD4;--ember:#FDBA74;--line:rgba(232,234,242,.1);--sans:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark;scroll-behavior:smooth}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{font-family:var(--sans);background:var(--ink);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+body{font-family:var(--sans);background:radial-gradient(ellipse at 78% 8%,rgba(94,234,212,.09),transparent 32rem),radial-gradient(ellipse at 8% 38%,rgba(124,58,237,.12),transparent 30rem),var(--ink);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;padding-bottom:env(safe-area-inset-bottom,0px)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:60}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}
@@ -121,9 +126,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 /* Responsive */
 @media (max-width:900px){
   .burger{display:block}
-  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px 24px 20px;background:var(--ink);border-bottom:1px solid var(--line);opacity:0;pointer-events:none;transform:translateY(-6px);transition:opacity .3s,transform .3s}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px 24px 20px;background:rgba(8,12,22,.98);border-bottom:1px solid var(--line);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-6px);transition:opacity .3s,transform .3s,visibility .3s}
   .links a{display:block;padding:14px 0;border-top:1px solid var(--line);color:var(--text);font-size:1.05rem}
-  .open .links{opacity:1;pointer-events:auto;transform:none}
+  .open .links{opacity:1;visibility:visible;pointer-events:auto;transform:none}
   .hero .wrap,.about{grid-template-columns:1fr;gap:48px}
   .row{grid-template-columns:1fr;gap:10px}
 }
@@ -160,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="burger" type="button" aria-label="Toggle navigation menu" aria-controls="links" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -168,7 +173,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div>
       <h1 class="hi" style="--d:.05s">Mahammadali<br>Aglodiya</h1>
-      <p class="role hi" style="--d:.25s">I build <span id="typed"></span></p>
+      <p class="role hi" style="--d:.25s">I build <span id="typed">full-stack web applications.</span></p>
       <p class="intro hi" style="--d:.4s">Full-stack developer and AI/ML enthusiast turning ideas into practical, user-friendly applications across React interfaces, FastAPI and PHP backends, relational databases and AI-powered workflows.</p>
       <div class="actions hi" style="--d:.55s">
         <a class="btn btn-p" href="#work">See selected work</a>
@@ -367,7 +372,9 @@ Document intelligence with Gemini
 const nav = document.querySelector('.nav');
 const burger = document.querySelector('.burger');
 const prog = document.getElementById('prog');
+const typed = document.getElementById('typed');
 
+if (nav && burger) {
 burger.addEventListener('click', () => {
   const open = nav.classList.toggle('open');
   burger.setAttribute('aria-expanded', String(open));
@@ -376,14 +383,29 @@ document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', (
   nav.classList.remove('open');
   burger.setAttribute('aria-expanded', 'false');
 }));
+}
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav && burger) {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.focus();
+  }
+});
 
 const onScroll = () => {
   const h = document.documentElement;
   const max = h.scrollHeight - h.clientHeight;
-  prog.style.transform = `scaleX(${max > 0 ? h.scrollTop / max : 0})`;
-  nav.classList.toggle('scrolled', window.scrollY > 10);
+  if (prog) prog.style.transform = `scaleX(${max > 0 ? h.scrollTop / max : 0})`;
+  if (nav) nav.classList.toggle('scrolled', window.scrollY > 10);
 };
 window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 900 && nav && burger) {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }
+});
 onScroll();
 
 const words = [
@@ -392,10 +414,9 @@ const words = [
   'document intelligence with Gemini.',
   'products from idea to launch.'
 ];
-const typed = document.getElementById('typed');
-if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+if (typed && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   typed.textContent = words[0];
-} else {
+} else if (typed) {
   let w = 0, c = 0, del = false;
   const tick = () => {
     const t = words[w];
@@ -413,7 +434,8 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   tick();
 }
 
-document.getElementById('yr').textContent = new Date().getFullYear();
+const year = document.getElementById('yr');
+if (year) year.textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
