@@ -1,501 +1,136 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=350&color=0:050816,25:0f172a,50:1e1b4b,75:312e81,100:7c3aed&text=MAHAMMADALI%20AGLODIYA&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=⚡%20FULL%20STACK%20DEVELOPER%20•%20AI/ML%20ENGINEER%20•%20THE%20TOM%20CODES&descAlignY=60&descSize=22" />
-
-</div>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=32&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1100&lines=⚡+FULL+STACK+DEVELOPER;🚀+REACT+•+FASTAPI+•+LARAVEL+ARCHITECT;🧠+YOLOv8+•+OpenCV+•+AI/ML+ENGINEER;🔥+BUILDING+HIGH+PERFORMANCE+APPLICATIONS;💻+MODERN+UI%2FUX+SPECIALIST;⚔️+THE+TOM+CODES" />
-
-</div>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=TheTomCodes&style=for-the-badge&color=00F7FF" />
-<img src="https://img.shields.io/github/followers/TheTomCodes?style=for-the-badge&logo=github&color=7C3AED&labelColor=000000" />
-<img src="https://img.shields.io/github/stars/TheTomCodes?style=for-the-badge&logo=github&color=00F7FF&labelColor=000000" />
-
-</div>
-
----
-
-# <div align="center">⚡ SYSTEM.INIT() ⚡</div>
-
-<table>
-<tr>
-<td width="60%">
-
-```yaml
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-👨‍💻 NAME       : Mahammadali Aglodiya
-🚀 ROLE       : Full Stack Developer
-🧠 SPECIALITY : AI/ML + Backend Systems
-📍 LOCATION   : Ahmedabad, Gujarat, India
-🎓 EDUCATION  : MCA Student
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-SYSTEM BOOTING...
-
-[██████████████████████] 100%
-
-✔ React Environment Loaded
-✔ FastAPI Backend Running
-✔ YOLOv8 AI Engine Connected
-✔ PostgreSQL Database Ready
-✔ Tailwind UI Initialized
-
-STATUS : READY FOR DEPLOYMENT 🚀
-```
-
-</td>
-
-<td width="40%">
-
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%" />
-
-</td>
-</tr>
-</table>
-
----
-
-# <div align="center">🌌 ABOUT ME 🌌</div>
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-## 💫 Developer Profile
-
-- ⚡ Full Stack Web Developer
-- 🚀 Passionate about scalable applications
-- 🧠 AI/ML integration enthusiast
-- 🎨 Modern UI/UX focused
-- 🔥 Backend architecture specialist
-- 💻 Clean code advocate
-
-</td>
-
-<td width="50%">
-
-```javascript
-const Mahammadali = {
-
-    languages: [
-        "Python",
-        "PHP",
-        "JavaScript",
-        "Java",
-        "C#",
-        "C",
-        "C++"
-    ],
-
-    frontend: [
-        "React",
-        "TailwindCSS",
-        "Bootstrap",
-        "HTML5",
-        "CSS3"
-    ],
-
-    backend: [
-        "FastAPI",
-        "Flask",
-        "Laravel"
-    ],
-
-    database: [
-        "MySQL",
-        "PostgreSQL"
-    ],
-
-    ai_ml: [
-        "YOLOv8",
-        "OpenCV",
-        "SQLAlchemy"
-    ],
-
-    tools: [
-        "GitHub",
-        "VS Code",
-        "Visual Studio",
-        "Jupyter"
-    ],
-
-    goal: "Build futuristic applications 🚀"
-};
-```
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-# <div align="center">⚔️ TECH STACK MATRIX ⚔️</div>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,php,js,java,c,cpp,cs,html,css,react,fastapi,flask,laravel,tailwind,bootstrap,mysql,postgresql,git,github,vscode,visualstudio,jupyter&theme=dark" />
-
-</div>
-
----
-
-# <div align="center">🧠 AI / ML STACK 🧠</div>
-
-<div align="center">
-
-| Technology | Usage |
-|---|---|
-| YOLOv8 | Satellite Detection |
-| OpenCV | Image Processing |
-| FastAPI | AI APIs |
-| Flask | ML Integration |
-| PostgreSQL | Database |
-| SQLAlchemy | ORM System |
-
-</div>
-
----
-
-# <div align="center">🚀 FEATURED PROJECTS 🚀</div>
-
----
-
-<table>
-<tr>
-<td width="50%">
-
-# 🛰️ SATELLITE IMAGE DETECTION SYSTEM
-
-```diff
-+ YOLOv8 Real-time Detection
-+ FastAPI + Flask Backend
-+ JWT Authentication
-+ PostgreSQL Database
-+ GIS Visualization
-+ React Frontend
-```
-
-### ⚡ TECHNOLOGIES
-
-- Python
-- React 18
-- FastAPI
-- Flask
-- YOLOv8
-- OpenCV
-- PostgreSQL
-- JWT
-- Leaflet.js
-
-</td>
-
-<td width="50%">
-
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="100%" />
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="100%" />
-
-</td>
-
-<td width="50%">
-
-# 🛒 GROCERY STORE MANAGEMENT SYSTEM
-
-```yaml
-Features:
-  - Inventory Management
-  - Billing System
-  - Product Tracking
-  - Analytics Dashboard
-  - User Authentication
-```
-
-### ⚡ TECHNOLOGIES
-
-- PHP
-- SQL
-- JavaScript
-- Bootstrap
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%">
-
-# 👨‍💼 EMPLOYEE MANAGEMENT SYSTEM
-
-```yaml
-Features:
-  - Employee Records
-  - Admin Dashboard
-  - Search & Filter
-  - Responsive UI
-  - Dynamic Management
-```
-
-### ⚡ TECHNOLOGIES
-
-- PHP
-- MySQL
-- JavaScript
-- Tailwind CSS
-
-</td>
-
-<td width="50%">
-
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="100%" />
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100%" />
-
-</td>
-
-<td width="50%">
-
-# 🏫 CLASSROOM MANAGEMENT SYSTEM
-
-```yaml
-Features:
-  - Attendance Management
-  - Student Records
-  - Assignment Tracking
-  - Role Based Access
-  - Dashboard UI
-```
-
-### ⚡ TECHNOLOGIES
-
-- PHP
-- MySQL
-- JavaScript
-- Tailwind CSS
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%">
-
-# 🏢 SOCIETY MANAGEMENT SYSTEM
-
-```yaml
-Features:
-  - Resident Management
-  - Maintenance Tracking
-  - Payment Management
-  - Responsive Dashboard
-  - Admin Control Panel
-```
-
-### ⚡ TECHNOLOGIES
-
-- PHP
-- MySQL
-- JavaScript
-- Bootstrap
-
-</td>
-
-<td width="50%">
-
-<img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="100%" />
-
-</td>
-</tr>
-</table>
-
----
-
-# <div align="center">💼 EXPERIENCE 💼</div>
-
-## 🚀 PYTHON DEVELOPER INTERN — BISAG-N
-
-```bash
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-COMPANY       : BISAG-N
-ROLE          : Python Developer Intern
-DURATION      : 3 Months
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-TECH STACK
-
-✔ Python
-✔ FastAPI
-✔ Flask
-✔ YOLOv8
-✔ OpenCV
-✔ PostgreSQL
-✔ SQLAlchemy
-✔ JWT Authentication
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-RESPONSIBILITIES
-
-→ AI Satellite Detection
-→ Backend API Development
-→ ML Model Integration
-→ Database Management
-→ Performance Optimization
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
----
-
-# <div align="center">🎓 EDUCATION 🎓</div>
-
-<div align="center">
-
-| Degree | Institute | Year |
-|---|---|---|
-| 🎓 MCA | L.J. Institute of Management Studies | 2024 — Present |
-| 🎓 BCA | I.T. Sheliya Jafari B.C.A College | 2021 — 2024 |
-
-</div>
-
----
-
-# <div align="center">📊 GITHUB ANALYTICS 📊</div>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TheTomCodes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=7C3AED&text_color=FFFFFF&count_private=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=TheTomCodes&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=7C3AED&currStreakLabel=FFFFFF" />
-
-</div>
-
-<div align="center">
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheTomCodes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" />
-
-</div>
-
----
-
-# <div align="center">📈 ACTIVITY GRAPH 📈</div>
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheTomCodes&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F7FF&line=7C3AED&point=FFFFFF" />
-
-</div>
-
----
-
-# <div align="center">🏆 TROPHY SYSTEM 🏆</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=TheTomCodes&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4" />
-
-</div>
-
----
-
-# <div align="center">🐍 CONTRIBUTION MATRIX 🐍</div>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheTomCodes/TheTomCodes/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
-
-# <div align="center">⚡ LIVE SKILL STATUS ⚡</div>
-
-<div align="center">
-
-```diff
-+ Frontend Development   ████████████████ 95%
-+ Backend Development    ███████████████  92%
-+ Database Systems       ██████████████   88%
-+ AI / ML Integration    ████████████     82%
-+ UI / UX Design         ███████████████  90%
-```
-
-</div>
-
----
-
-# <div align="center">🌐 CONNECT WITH ME 🌐</div>
-
-<div align="center">
-
-<a href="mailto:mohammadaliaglodiya51@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-FF0000?style=for-the-badge&logo=gmail&logoColor=white" />
+<!--
+  GitHub Profile README for TheTomCodes
+  Save this file as README.md in a public repository named exactly: TheTomCodes
+  GitHub profile READMEs support Markdown and sanitized HTML, not custom CSS or JavaScript.
+  Motion below is provided by animated SVG/image services.
+--><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:111827,70:312e81,100:06b6d4&text=MAHAMMADALI%20AGLODIYA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descAlignY=60&descSize=17&animation=fadeIn" alt="Mahammadali Aglodiya profile banner" /><a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=850&lines=Building+useful+full-stack+applications;Connecting+AI%2FML+with+real-world+workflows;Python+%7C+React+%7C+FastAPI+%7C+PHP;Turning+ideas+into+working+software" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=850&lines=Building+useful+full-stack+applications;Connecting+AI%2FML+with+real-world+workflows;Python+%7C+React+%7C+FastAPI+%7C+PHP;Turning+ideas+into+working+software" alt="Animated introduction" />
 </a>
+<a href="mailto:mohammadaliaglodiya51@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/TheTomCodes"><img src="https://img.shields.io/badge/GitHub-TheTomCodes-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=TheTomCodes&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
 
-<a href="https://github.com/TheTomCodes">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://img.shields.io/github/followers/TheTomCodes?style=flat&logo=github&label=Followers&color=0891b2" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/TheTomCodes?style=flat&logo=github&label=Stars&color=7c3aed" alt="GitHub stars" /></div>01 / Developer profile
+<table>
+<tr>
+<td width="62%" valign="top">Hi, I'm Mahammadali.
+I'm a full-stack developer and AI/ML enthusiast with hands-on experience building web applications using Python, PHP, JavaScript, and MySQL. I enjoy developing clean, responsive interfaces and connecting them to reliable backend services.
 
-<a href="https://linkedin.com">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+My project work includes computer vision with YOLOv8 and OpenCV, OCR-based document processing, and LLM-powered document understanding with the Google Gemini API. I also completed a 3-month Python Developer internship at BISAG-N, Gandhinagar.
+- Building full-stack applications and REST APIs
+- Exploring practical AI/ML and computer-vision workflows
+- Working with relational databases and authentication
+- Interested in maintainable code, useful products, and continuous learning
+</td>
+<td width="38%" valign="top">+--------------------------------+
+|       DEVELOPER SNAPSHOT       |
++--------------------------------+
+| NAME      Mahammadali Aglodiya |
+| ROLE      Full-Stack Developer |
+| FOCUS     AI/ML + Web Apps     |
+| BACKEND   Python / PHP         |
+| FRONTEND  React / JavaScript   |
+| DATABASE  MySQL / PostgreSQL   |
+| STATUS    Open to opportunities|
++--------------------------------+
+</td>
+</tr>
+</table>02 / Core technology stack
+<div align="center"><img src="https://skillicons.dev/icons?i=python,php,js,html,css,react,fastapi,flask,tailwind,bootstrap,mysql,postgres,git,github,vscode,visualstudio&theme=dark&perline=8" alt="Technology stack icons" /></div>Area	Technologies
+Languages	Python, PHP, SQL, HTML5, CSS3, JavaScript
+Frontend	React, Tailwind CSS, Bootstrap
+Backend & APIs	FastAPI, Flask, PHP
+Databases & ORM	MySQL, PostgreSQL, SQLAlchemy
+AI, ML & Document Processing	YOLOv8, OpenCV, Tesseract OCR, Google Gemini API
+Other Tools	JWT, Leaflet.js, WordPress, GitHub, VS Code, Visual Studio 2022, Jupyter Notebook, XAMPP, pgAdmin 4
 
-<a href="https://twitter.com">
-<img src="https://img.shields.io/badge/TWITTER-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-</a>
 
-</div>
+03 / Featured projects
+<div align="center">Selected full-stack and AI-powered work
+</div><table>
+<tr>
+<td width="50%" valign="top">01. NeuroScan AI
+Brain Tumour Detection Platform
 
----
+A full-stack medical-imaging platform for brain tumour detection and classification.
+- React dashboard for scan analysis, patient records, and analytics
+- Flask + YOLOv8 inference service with detection and classification model routing
+- OpenCV fallback for lesion segmentation
+- FastAPI backend with JWT authentication and role-based access
+- PostgreSQL patient records, ICD-10 codes, and risk scoring
+- Single-scan and full-history PDF report export
+Stack: Python · React · Flask · FastAPI · YOLOv8 · OpenCV · SQLAlchemy · PostgreSQL · JWT
+</td>
+<td width="50%" valign="top">02. Scanline
+AI Document Processing Platform
 
-<div align="center">
+An end-to-end document workflow for scanned IDs, invoices, certificates, and reports.
+- OCR and Google Gemini API for document classification and field extraction
+- Low-confidence results flagged for human review
+- Full-text search and CSV export
+- Audit log and admin dashboard
+- Built around a FastAPI and PostgreSQL backend with a React interface
+Stack: Python · FastAPI · PostgreSQL · React · Tailwind CSS · Tesseract OCR · Google Gemini API · JWT
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">03. Satellite Image Detection System
+AI + GIS Detection Platform
 
-# 🚀 CODE • BUILD • INNOVATE • REPEAT 🚀
+A full-stack GIS platform for processing high-resolution satellite imagery with custom-trained YOLOv8 models.
+- React-based interface and automated analytics dashboard
+- FastAPI and Flask detection services
+- Leaflet.js map layers and client-side drawing tools
+- Capture coordinates and trigger detection pipelines
+- Statistics and report rendering
+Stack: Python · React · FastAPI · Flask · YOLOv8 · OpenCV · PostgreSQL · JWT · Leaflet.js
+</td>
+<td width="50%" valign="top">Project focus
+From user interface to AI workflow
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+Across these projects, my work connects frontend experiences with backend APIs, relational data, authentication, and AI-assisted processing.
 
-</div>
+Areas explored:
+- Image detection and classification
+- OCR and structured data extraction
+- Human review for low-confidence AI results
+- Dashboards, reporting, and data management
+</td>
+</tr>
+</table>04 / Additional projects
+Project	What it does	Technologies
+Society Management System	Multi-role residential operations, maintenance tracking, resident profiles, and ledger entries	PHP, MySQL, JavaScript, Bootstrap
+Grocery Store Management System	Inventory and point-of-sale workflows, stock-variance detection, and invoicing	PHP, SQL, JavaScript, Bootstrap
+Classroom Management System	Student and instructor workflows, attendance/records, and role-based access	PHP, MySQL, JavaScript, Tailwind CSS
+Employee Management System	Employee records, organizational structure, position logs, and administration	PHP, MySQL, JavaScript, Tailwind CSS
 
----
 
-<div align="center">
+05 / Professional experience
+Python Developer Intern — BISAG-N
+Gandhinagar, Gujarat · 3 months
+- Developed a Satellite Image Detection System using YOLOv8 for object detection on geospatial imagery.
+- Built RESTful APIs using FastAPI and Flask for backend communication.
+- Worked with PostgreSQL and SQLAlchemy ORM to manage relational data.
+- Implemented JWT-based authentication.
+06 / Education
+Qualification	Institute	Period / Status
+Master of Computer Applications (MCA)	L. J. Institute of Computer Applications, Ahmedabad	2024–2026 · Listed as pursuing in the resume
+Bachelor of Computer Applications (BCA)	I.T. Sheliya Jafari B.C.A. College, Siddhpur	2021–2024
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:050816,25:0f172a,50:1e1b4b,75:312e81,100:7c3aed" />
 
-</div>
+07 / GitHub analytics
+<div align="center"><img height="175" src="https://github-readme-stats.vercel.app/api?username=TheTomCodes&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics" />
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=TheTomCodes&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=E5E7EB&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheTomCodes&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E5E7EB&langs_count=8" alt="Most used GitHub languages" />
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheTomCodes&bg_color=0D1117&color=22D3EE&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://github-profile-trophy.vercel.app/?username=TheTomCodes&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies" /></div>08 / Let's connect
+<div align="center">I'm interested in opportunities where I can contribute to full-stack development, Python backend engineering, and practical AI/ML applications.
+
+<a href="mailto:mohammadaliaglodiya51@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadaliaglodiya51%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" /></a>
+<a href="https://github.com/TheTomCodes"><img src="https://img.shields.io/badge/GitHub-Follow%20TheTomCodes-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub" /></a>
+
+
+
+BUILD · LEARN · SOLVE · IMPROVE
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:06b6d4,45:312e81,100:050816" alt="Animated footer banner" /></div>
