@@ -69,7 +69,7 @@
     .mono { font-family: var(--font-mono); }
     .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-    /* Background: drifting colour blobs + subtle grain + pointer glow */
+    /* Background: drifting colour blobs + grain + pointer glow */
     .bg-layer { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
     .blob { position: absolute; border-radius: 50%; filter: blur(100px); opacity: .32; animation: drift 24s ease-in-out infinite alternate; }
     .b1 { width: 560px; height: 560px; background: var(--amber); top: -160px; left: -140px; }
@@ -99,7 +99,6 @@
     }
     .cursor-glow.on { opacity: 1; }
 
-    /* Scroll progress */
     .progress {
       position: fixed;
       top: 0; left: 0; right: 0;
@@ -403,7 +402,7 @@
       mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
     }
     .ticker-track { display: flex; width: max-content; animation: ticker 40s linear infinite; }
-    .ticker-group { display: flex; gap: 0; flex-shrink: 0; }
+    .ticker-group { display: flex; flex-shrink: 0; }
     .ticker-item {
       display: inline-flex;
       align-items: center;
@@ -417,7 +416,7 @@
     @keyframes ticker { to { transform: translateX(-50%); } }
 
     /* =========================================================
-       STATS BENTO
+       KPIs
        ========================================================= */
     .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
     .kpi {
@@ -452,6 +451,7 @@
       color: var(--text);
     }
     .kpi p { position: relative; margin-top: 8px; font-size: .95rem; }
+    .kpis-section { padding-top: clamp(56px, 8vw, 96px); }
 
     /* =========================================================
        SECTION HEAD
@@ -695,7 +695,7 @@
     .meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .9rem; color: var(--muted); }
     .meta .mono:first-child { color: var(--teal); }
     .meta .mono:last-child { color: var(--amber); }
-    .p-list.job-list li::before { background: var(--amber); }
+    .job-list li::before { background: var(--amber); }
 
     .edu { margin-top: 90px; }
     .edu h3 { font-size: 1.6rem; margin-bottom: 28px; }
@@ -709,7 +709,15 @@
     }
     .edu-item h4 { font-size: 1.15rem; margin-bottom: 8px; }
     .edu-item p { font-size: .95rem; }
-    .edu-item span { display: inline-block; margin-top: 14px; padding: 5px 11px; border-radius: 999px; background: color-mix(in srgb, var(--c) 14%, transparent); font: 500 .8rem var(--font-mono); color: var(--c); }
+    .edu-item span {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--c) 14%, transparent);
+      font: 500 .8rem var(--font-mono);
+      color: var(--c);
+    }
 
     /* =========================================================
        GITHUB
@@ -867,7 +875,6 @@
 </head>
 <body>
 
-  <!-- Background layers -->
   <div class="bg-layer" aria-hidden="true">
     <div class="blob b1"></div>
     <div class="blob b2"></div>
@@ -985,7 +992,7 @@
     </div>
 
     <!-- ===================== KPIs ===================== -->
-    <section class="stats-section" aria-label="Highlights" style="padding-top:clamp(56px,8vw,96px)">
+    <section class="kpis-section" aria-label="Highlights">
       <div class="container kpis">
         <div class="kpi reveal" style="--c:var(--amber); --d:0s">
           <i class="fa-solid fa-layer-group"></i>
@@ -1487,9 +1494,7 @@
       }, { threshold: 0.6 });
       counters.forEach(el => countObserver.observe(el));
 
-      /* 8) Timeline and console effects are handled by CSS on .in, plus the timeline scroll fill above */
-
-      /* 9) Cursor glow that eases toward the pointer */
+      /* 8) Cursor glow that eases toward the pointer (desktop only) */
       if (finePointer) {
         const glow = document.getElementById('cursor-glow');
         let x = window.innerWidth / 2, y = window.innerHeight / 2, cx = x, cy = y;
@@ -1506,7 +1511,7 @@
         loop();
       }
 
-      /* 10) 3D tilt on the hero viewport and featured project */
+      /* 9) 3D tilt on the hero viewport and featured project (desktop only) */
       if (finePointer) {
         document.querySelectorAll('.tilt').forEach(card => {
           card.addEventListener('pointermove', e => {
@@ -1523,7 +1528,7 @@
         });
       }
 
-      /* 11) Pointer-following glow on project cards */
+      /* 10) Pointer-following glow on project cards */
       document.querySelectorAll('.spot').forEach(el => {
         el.addEventListener('pointermove', e => {
           const rect = el.getBoundingClientRect();
@@ -1532,7 +1537,7 @@
         });
       });
 
-      /* 12) Tech filter tabs */
+      /* 11) Tech filter tabs */
       const tabs = [...document.querySelectorAll('.tab')];
       const tiles = [...document.querySelectorAll('.tile')];
       tabs.forEach(tab => {
@@ -1554,7 +1559,7 @@
         });
       });
 
-      /* 13) Copy email with toast feedback */
+      /* 12) Copy email with toast feedback */
       const toast = document.getElementById('toast');
       let toastTimer;
       const showToast = message => {
@@ -1572,7 +1577,7 @@
         }
       });
 
-      /* 14) Live GitHub numbers (placeholders stay if the API is unreachable) */
+      /* 13) Live GitHub numbers (placeholders stay if the API is unreachable) */
       fetch('https://api.github.com/users/TheTomCodes', { headers: { Accept: 'application/vnd.github+json' } })
         .then(res => (res.ok ? res.json() : Promise.reject(res.status)))
         .then(data => {
@@ -1582,7 +1587,7 @@
         })
         .catch(() => { /* keep placeholders */ });
 
-      /* 15) Footer year */
+      /* 14) Footer year */
       document.getElementById('year').textContent = new Date().getFullYear();
     })();
   </script>
